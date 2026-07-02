@@ -1,2 +1,2 @@
 "five"
-"it is Conflict branch"
+"it is Conflict branch "
